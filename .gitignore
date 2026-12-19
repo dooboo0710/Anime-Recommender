@@ -1,0 +1,26 @@
+# Python venv
+.anirec/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# React dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Mac system files
+.DS_Store
+
+# Raw and processed datasets
+datasets/raw/*
+datasets/processed/*
+
+# Machine learning artifacts
+artifacts/models/
+artifacts/vectorizers/
